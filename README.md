@@ -23,7 +23,7 @@
 
 ---
 
-## 快速开始
+## Quick start
 
 ```bash
 git clone https://github.com/badhope/Flow.git && cd Flow
@@ -135,7 +135,7 @@ Details in [docs/CROSS-BORDER.md](docs/CROSS-BORDER.md).
 
 ---
 
-## 架构
+## Architecture
 
 ```
 React 19 + Vite + Tailwind        NestJS 12 + Drizzle ORM
@@ -150,9 +150,9 @@ React 19 + Vite + Tailwind        NestJS 12 + Drizzle ORM
 
 ---
 
-## 文档
+## Documentation
 
-| 文档 | 内容 |
+| Document | Contents |
 |---|---|
 | [ARCHITECTURE](docs/ARCHITECTURE.md) | 分层、数据表、AI 网关、审批协议、安全模型 |
 | [AI-AGENTS](docs/AI-AGENTS.md) | 5 个 Agent、工具清单、降级行为 |

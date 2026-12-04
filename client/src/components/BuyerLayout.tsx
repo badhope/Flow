@@ -5,6 +5,7 @@ import { Link, NavLink, Outlet, useNavigate } from 'react-router-dom';
 import ShopperWidget from './ShopperWidget';
 import { ShoppingCart, Store, Globe, Search, User, LogOut, Heart, ChevronDown, Menu, MapPin } from 'lucide-react';
 import logoHorizontal from '@/assets/branding/logo-horizontal.png';
+import logoWhite from '@/assets/branding/logo-white.png';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import {
